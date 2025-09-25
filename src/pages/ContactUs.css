@@ -1,0 +1,47 @@
+.contact-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 2rem;
+  padding: 20px;
+}
+
+.contact-details {
+  flex: 1;
+  font-size: 15px;
+  line-height: 1.6;
+  width: 5000px;
+}
+
+.location-icon {
+  color: green;
+  margin-right: 8px;
+}
+
+.contact-map {
+  flex: 1;
+  text-align: center;
+}
+
+.map-box {
+  cursor: pointer;
+  border: 2px solid #ddd;
+  border-radius: 10px;
+  overflow: hidden;
+  transition: transform 0.3s ease;
+}
+
+.map-box:hover {
+  transform: scale(1.03);
+}
+
+.map-image {
+  width: 100%;
+  height: auto;
+}
+
+.map-note {
+  font-size: 14px;
+  color: #555;
+  margin-top: 5px;
+}
